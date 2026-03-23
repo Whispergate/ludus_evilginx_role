@@ -1,0 +1,17 @@
+---
+# Evilginx install location
+evilginx_install_dir: /opt/evilginx3
+evilginx_phishlets_dir: /opt/phishlets
+
+# Source directory on the Ansible controller containing .yaml phishlets
+evilginx_phishlets_src: ""
+
+# Evilginx runtime config
+evilginx_domain: "phish.attacker.local"
+evilginx_ipv4: "127.0.0.1"
+evilginx_redirect_url: "https://www.google.com"
+
+# Evilginx release to install
+# Check https://github.com/kgretzky/evilginx2/releases for latest
+evilginx_version: "3.3.0"
+evilginx_arch: "linux_amd64"
