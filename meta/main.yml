@@ -2,7 +2,7 @@
 galaxy_info:
   role_name: ludus_evilginx_role
   author: course
-  description: Deploys Evilginx 3 MITM phishing framework for CTF range
+  description: Deploys Evilginx 3 MITM phishing framework
   min_ansible_version: "2.9"
   platforms:
     - name: Ubuntu
